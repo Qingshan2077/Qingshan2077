@@ -12,7 +12,6 @@
 ---
 
 
-
 <div align="center">
 
 ```bash
@@ -50,51 +49,6 @@ location  : China 🇨🇳
 
 </div>
 
----
-
-<div align="center">
-
-## ⏱️ WakaTime Coding Activity
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-136%20hrs%2017%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 432.7 kB Used in GitHub's Storage 
- > 
-> 🏆 322 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 30 Public Repositories 
- > 
-> 🔑 8 Private Repositories 
- > 
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-```
-
-**I Mostly Code in Python** 
-
-```text
-Python                   9 repos             ███████████░░░░░░░░░░░░░░   45.00 % 
-Java                     4 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-GDScript                 1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-Go                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-```
-
-
-
-
- Last Updated on 31/10/2026 21:46:38 UTC
-<!--END_SECTION:waka-->
 
 ---
 
